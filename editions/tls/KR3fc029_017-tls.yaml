@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc029/tls/v1/juan/17
+seq: 17
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 定法平方算術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc029.xml
+hash: sha256:66773edd6277ee7d66d4e00a2a4e155b7b2b616b1540686804f90763567c16f1

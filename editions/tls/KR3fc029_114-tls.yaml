@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc029/tls/v1/juan/114
+seq: 114
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 所載人數為長成一長方形船數與人數相加即如長闊之和和數既比船數多四分之三則是和數為四分每船所載人數為三分船數為一分即闊為一分長為三分也故將共人數三分之而取其一則人數與船數同為一分而成正方形矣故平方開之即得船數每船所載人數既為船數之三倍故三因之為所載人數也
+  hash: sha256:40de6852d496d3f2be4c8a62a9bb622b4d31b14126e0c7ca526ceb5f11018a19
+metadata:
+  title: 定法平方算術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc029.xml
+hash: sha256:6a50414cf3e94e79f03796aa9dd34377936211ecbf0f6786430bc5fb72728864

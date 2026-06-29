@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc029/tls/v1/juan/58
+seq: 58
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 開方法算之而得也帶縱平方者兩等邊直角長方面積也有積數因長比闊之較或長與闊之和而得邊故曰帶縱蓋正方之縱橫皆同故止有積即可得其邊若長方則縰橫不等知其積又必知其縱橫相差之較或縱橫相併之和始能得其邊故以長闊之較為問者則用較為帶縱加所開之數商除之而得闊或四因積數加較自乘平方開之即長闊之和和加較半之而得長和減較半之而得闊或半較自乘加原積而開平方即
+  hash: sha256:119351b1d0cc67d96fda62ae95b25c714a829a5acb3d16477d2a912abc79f74c
+metadata:
+  title: 定法平方算術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc029.xml
+hash: sha256:51211ca4c4a489d9f788c9db935fdd2402c21aed5602bc21bbbc2e127610643a

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc029/tls/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 將此船米分載各船每船領去一石其本船尙餘一石問共船幾何法列米六千五百六十一石為萬積於一石上定單位五百石上定十位其六千五百石為初商積以初商本位計之則五百石為初商積之單位而六千五百為六十五與八自乘之數相準卽定初商為八書於方積五百之上而以八自乘之六十四書於初商積之下相減餘一百爰以餘積六十一續書於下共一百六十一為次商廉隅之共積而以初商八作八十倍之得一百六十為廉法以除一百六十一足一倍即定次商為一書於方積一石之上而以次商一為隅法與廉法一百六十相加共得一百六十一為廉隅共法書於餘積之左以次商一乘之仍得一百六十一與餘積相減恰盡是開得八十一為其船數
+  hash: sha256:ef5fe5a3f52a7ba7e1337b8373d7791eb90dbfbbd43dfeca73e846d69a8a09f5
+metadata:
+  title: 定法平方算術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc029.xml
+hash: sha256:8a28b9e28082eaa1c877d7ecb4bddcdcdbeea4c06a7eae99ff1b16c887980f3e

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc029/tls/v1/juan/72
+seq: 72
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又為兩方廉一縱廉一小隅復成一磬折形得三商四商以至多商皆依此法遞折開之又法以積一千二百五十四尺用四因之得五千零一十六尺而以縱多五尺自乘得二十五尺加入四因之數得五千零四十一尺開方得七十一尺即為長闊相和之數乃以縱多五尺與長闊之和七十一尺相加得七十六尺折半得三十八尺即長方之長減縱多五尺即長方之闊也又法先將縱多五尺折半得二尺五寸為半較自乘得六尺二十五寸與原積一千二百五十四尺相加得一千二百六十尺二十五寸開方得三十五尺五寸為半和於半和減半較得三十三尺為闊於半和加半較得三十八尺為長也
+  hash: sha256:12c12f48c4692a9ada0ab1119aeb1caf54cca5b0068d2c795abaeb86b814d3f6
+metadata:
+  title: 定法平方算術
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc029.xml
+hash: sha256:dd2d9392da75f68df9f69e9a9993a2a78c75a06c5af854b4144bee32c5b7cfc0
