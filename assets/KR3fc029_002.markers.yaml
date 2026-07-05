@@ -9,8 +9,6 @@ markers:
   - {type: line-break, offset: 20, content: '', id: KX_3}
   - {type: 'tls:seg', offset: 40, content: '', id: KR3fc029_tls_001-p1.s4}
   - {type: line-break, offset: 40, content: '', id: KX_4}
-  - {type: substitution, offset: 45, original: 横, replacement: 橫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4506}}
-  - {type: substitution, offset: 52, original: 葢, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3256}}
   - {type: 'tls:seg', offset: 60, content: '', id: KR3fc029_tls_001-p1.s5}
   - {type: line-break, offset: 60, content: '', id: KX_5}
   - {type: 'tls:seg', offset: 80, content: '', id: KR3fc029_tls_001-p1.s6}
@@ -40,4 +38,4 @@ markers:
   - {type: 'tls:seg', offset: 320, content: '', id: KR3fc029_tls_001-p1.s19}
   - {type: line-break, offset: 320, content: '', id: KX_19}
   back: []
-hash: sha256:6b42c0da4fb1cd1c021a4a05ae8fc038f6777e3040801f27a88908f1121370aa
+hash: sha256:751c6f57c5780f9ac345721165ff49cb9a94160e4761b400e2a80cf638a4385b
